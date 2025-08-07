@@ -6,8 +6,13 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		BD6379732E451B4300DF9ECC /* SecondView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD6379722E451B4300DF9ECC /* SecondView.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		BD6379642E45138400DF9ECC /* Navigation.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Navigation.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BD6379722E451B4300DF9ECC /* SecondView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SecondView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -32,6 +37,7 @@
 		BD63795B2E45138400DF9ECC = {
 			isa = PBXGroup;
 			children = (
+				BD6379722E451B4300DF9ECC /* SecondView.swift */,
 				BD6379662E45138400DF9ECC /* Navigation */,
 				BD6379652E45138400DF9ECC /* Products */,
 			);
@@ -119,6 +125,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				BD6379732E451B4300DF9ECC /* SecondView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

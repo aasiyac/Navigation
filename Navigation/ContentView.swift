@@ -14,7 +14,7 @@ struct ContentView: View {
                 Text("This is root view !")
                     .font(.body)
                     .fontWeight(.bold)
-                NavigationLink(destination: Text("You've arrived to the Second View 🎊!")
+                NavigationLink(destination: SecondView()
                     .fontWeight(.medium)) {
                         Text("Click me!")
                             .fontWeight(.medium)
@@ -26,6 +26,9 @@ struct ContentView: View {
                         .fontWeight(.medium)
                 }
             }// end VStack
+            .navigationTitle("Home")
+            .navigationBarTitleDisplayMode(.inline)
+            .navigationBarHidden(true)
         }// end navigationstack
         
     }// end body
